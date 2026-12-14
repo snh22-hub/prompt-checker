@@ -4,7 +4,7 @@ A simple client-side web tool that checks AI prompts and points out common probl
 
 How to Use
 
-1. Open the live demo: https://snh22-hub.github.io/prompt-checker/
+1. Open the live demo: https://github.com/snh22-hub/prompt-checker/blob/main/index.html
 2. Paste your prompt into the text box, or click "Load Weak Prompt" / "Load Strong Prompt".
 3. Click "Analyze Prompt".
 4. The tool will show a quality score, word count, and any issues it finds, along with suggestions.
